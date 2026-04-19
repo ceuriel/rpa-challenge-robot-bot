@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.robotcode_cache/
+
+output.xml
+log.html
+report.html
+challenge.xlsx
+bot_result.png
+
+results/
+geckodriver-*.log

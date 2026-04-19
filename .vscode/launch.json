@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "robotcode",
+            "request": "launch",
+            "name": "RobotCode: Run Current File",
+            "cwd": "${workspaceFolder}",
+            "target": "${file}",
+            "mode": "rpa",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "robotcode",
+            "request": "launch",
+            "name": "RobotCode: Test Explorer",
+            "purpose": "test",
+            "mode": "rpa",
+            "presentation": {
+                "hidden": true
+            }
+        }
+    ]
+}

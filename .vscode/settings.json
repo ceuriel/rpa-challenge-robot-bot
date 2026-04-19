@@ -1,0 +1,10 @@
+{
+    "robotcode.debug.attachPython": true,
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "robotcode.robocop.enabled": true,
+    "robotcode.robot.mode": "rpa",
+    "robotcode.robot.paths": [
+        "."
+    ],
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python"
+}
